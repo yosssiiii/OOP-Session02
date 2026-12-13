@@ -19,6 +19,21 @@
              *      - Better Memory and Performance with Large Data: Because classes are reference types, passing them to methods
              */
             #endregion
+            #region question 2
+            /*
+             *  a) Which class is the parent class?
+             *         -> Shipment
+             *  b) Which class is the child class?
+             *         -> ExpressShipment
+             *  c) What members are inherited by ExpressShipment?
+             *         -> inhert property (public string TrackingCode { get; set; })
+             *  d) Why is inheritance better than duplicating the same code in multiple classes?
+             *         ->Code Reusability
+             *         ->Easier Maintenance
+             *         ->Fewer Bugs & Consistency  
+             */
+
+            #endregion
         }
     }
 }
